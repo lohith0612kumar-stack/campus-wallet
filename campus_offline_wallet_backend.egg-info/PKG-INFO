@@ -1,0 +1,21 @@
+Metadata-Version: 2.4
+Name: campus-offline-wallet-backend
+Version: 0.1.0
+Summary: Backend for a campus offline wallet.
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: fastapi>=0.115.0
+Requires-Dist: sqlalchemy>=2.0.0
+Requires-Dist: psycopg[binary]>=3.2.0
+Requires-Dist: pydantic>=2.8.0
+Requires-Dist: pydantic-settings>=2.4.0
+Requires-Dist: cryptography>=43.0.0
+Requires-Dist: uvicorn>=0.30.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0.0; extra == "dev"
+Requires-Dist: httpx>=0.27.0; extra == "dev"
+
+# Campus Offline Wallet Backend
+
+This repository contains the backend foundation for a campus offline wallet
+that supports online and offline transaction reconciliation on a campus LAN.
